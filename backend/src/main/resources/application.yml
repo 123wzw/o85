@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  neo4j:
+    uri: bolt://localhost:7687
+    authentication:
+      username: neo4j
+      password: codesearch2024
+
+codesearch:
+  git:
+    repos-path: ./repos
+  milvus:
+    host: localhost
+    port: 19530
+  embedding:
+    api-url: http://localhost:5000/embed
+    dimension: 384
+  vector:
+    service:
+      url: http://localhost:5000
